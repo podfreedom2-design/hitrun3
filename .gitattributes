@@ -1,2 +1,8 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Text files use LF in the repo. Batch/PowerShell files check out as CRLF
+# (the test suite requires CRLF and no bare LF in every .bat).
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+# Frozen snapshot bytes are SHA-256 checked. Never rewrite line endings.
+data/snapshot_2026-11-30/** -text

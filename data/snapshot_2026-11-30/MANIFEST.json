@@ -1,0 +1,586 @@
+{
+ "ADVANC.BK": {
+  "file": "ADVANC_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "9abe2526bfda61dbafa1f2d34d052072f75c83e32806ef03cb209ac69cc127b1",
+  "copied_from": "/workspace/hitrun_v4/data/prices/ADVANC.BK.csv"
+ },
+ "AMATA.BK": {
+  "file": "AMATA_BK.csv",
+  "rows": 6661,
+  "first": "2000-01-05",
+  "last": "2026-11-30",
+  "sha256": "410f4ee1eb5fecfd84af16995f412af62c2e6083e23f593d1fb981ce8f8ca967",
+  "copied_from": "/workspace/hitrun_v4/data/prices/AMATA.BK.csv"
+ },
+ "AOT.BK": {
+  "file": "AOT_BK.csv",
+  "rows": 5570,
+  "first": "2004-03-11",
+  "last": "2026-11-30",
+  "sha256": "5feba1b7da21e7d77c7ec74e66837b30b03cf69f512f34df4753c48af547ce71",
+  "copied_from": "/workspace/hitrun_v4/data/prices/AOT.BK.csv"
+ },
+ "AP.BK": {
+  "file": "AP_BK.csv",
+  "rows": 6661,
+  "first": "2000-01-05",
+  "last": "2026-11-30",
+  "sha256": "57071a882ee49a8179b8f0a10e73bc2523f8dae6cd4c5d72f47e93dc73006c44",
+  "copied_from": "/workspace/hitrun_v4/data/prices/AP.BK.csv"
+ },
+ "BBL.BK": {
+  "file": "BBL_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "5f8ab3469b987011934fe93496d95f1f341d35d405a41a37f8fbaec62ee2e1ad",
+  "copied_from": "/workspace/hitrun_v4/data/prices/BBL.BK.csv"
+ },
+ "BCH.BK": {
+  "file": "BCH_BK.csv",
+  "rows": 5396,
+  "first": "2004-11-10",
+  "last": "2026-11-30",
+  "sha256": "ec48ffda24729c3b9df3e6daff342a28f7199e52d301003ae5580440a7da044b",
+  "copied_from": "/workspace/hitrun_v4/data/prices/BCH.BK.csv"
+ },
+ "BCP.BK": {
+  "file": "BCP_BK.csv",
+  "rows": 8077,
+  "first": "1994-08-02",
+  "last": "2026-11-30",
+  "sha256": "1ca45890369fcb526802c5c89bd5c3630150f53ab4af825a1c8c807bfac2638f",
+  "copied_from": "/workspace/hitrun_v4/data/prices/BCP.BK.csv"
+ },
+ "BDMS.BK": {
+  "file": "BDMS_BK.csv",
+  "rows": 6650,
+  "first": "2000-01-20",
+  "last": "2026-11-30",
+  "sha256": "607a160b93be276cbbecf1806e320639ac157995263fac2fc1051f96801350a2",
+  "copied_from": "/workspace/hitrun_v4/data/prices/BDMS.BK.csv"
+ },
+ "BEM.BK": {
+  "file": "BEM_BK.csv",
+  "rows": 4926,
+  "first": "2006-09-21",
+  "last": "2026-11-30",
+  "sha256": "6fc036eaeaadc045738b174455e640b260688cbd71ae9ddd5bbf4db962754095",
+  "copied_from": "/workspace/hitrun_v4/data/prices/BEM.BK.csv"
+ },
+ "BGRIM.BK": {
+  "file": "BGRIM_BK.csv",
+  "rows": 2273,
+  "first": "2017-07-20",
+  "last": "2026-11-30",
+  "sha256": "db23fa6ce14cc6fd1a15e9ca37b0117df539244f23aee315527a5adf75ab8005",
+  "copied_from": "/workspace/hitrun_v4/data/prices/BGRIM.BK.csv"
+ },
+ "BH.BK": {
+  "file": "BH_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "d149b6bf39f1e45a9a39e3925fa6095e910b509f96baaeb7bf4dc8afdeed7a26",
+  "copied_from": "/workspace/hitrun_v4/data/prices/BH.BK.csv"
+ },
+ "BJC.BK": {
+  "file": "BJC_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "1f7ab8599b541d5b1d72600900a5eb1033cb2952c2aa1aaa1901a63dd37bd306",
+  "copied_from": "/workspace/hitrun_v4/data/prices/BJC.BK.csv"
+ },
+ "BTG.BK": {
+  "file": "BTG_BK.csv",
+  "rows": 984,
+  "first": "2022-11-10",
+  "last": "2026-11-30",
+  "sha256": "fd7de07378d84450b6b3fc85be3eec853d7d2915b7411eb0464f5aea5f0cb289",
+  "copied_from": "/workspace/hitrun_v4/data/prices/BTG.BK.csv"
+ },
+ "CBG.BK": {
+  "file": "CBG_BK.csv",
+  "rows": 2919,
+  "first": "2014-11-21",
+  "last": "2026-11-30",
+  "sha256": "fe874042ada40c039f64234e5064d5ab52a5bb043053e599d6bf38ef37ead372",
+  "copied_from": "/workspace/hitrun_v4/data/prices/CBG.BK.csv"
+ },
+ "CENTEL.BK": {
+  "file": "CENTEL_BK.csv",
+  "rows": 6657,
+  "first": "2000-01-11",
+  "last": "2026-11-30",
+  "sha256": "ca029b9a3fd849f7af749d14c21fdacc3433cb29b2b8ba52977e7189065edad1",
+  "copied_from": "/workspace/hitrun_v4/data/prices/CENTEL.BK.csv"
+ },
+ "CHG.BK": {
+  "file": "CHG_BK.csv",
+  "rows": 3293,
+  "first": "2013-05-16",
+  "last": "2026-11-30",
+  "sha256": "a6bc5a5f4e8c02935f07f907539dc9ddce51e0d62b605a4377b418b7f254f638",
+  "copied_from": "/workspace/hitrun_v4/data/prices/CHG.BK.csv"
+ },
+ "COM7.BK": {
+  "file": "COM7_BK.csv",
+  "rows": 2748,
+  "first": "2015-08-10",
+  "last": "2026-11-30",
+  "sha256": "ceeea5cc753bd93c4adac3e1f08e72fb8a349c9e75bd74de47863a18a79e749b",
+  "copied_from": "/workspace/hitrun_v4/data/prices/_COM7.BK.csv"
+ },
+ "CPALL.BK": {
+  "file": "CPALL_BK.csv",
+  "rows": 5677,
+  "first": "2003-10-14",
+  "last": "2026-11-30",
+  "sha256": "daf169be112f751100ad6c7bda67a632373f51748aea588ad01ad5ed3ea6967b",
+  "copied_from": "/workspace/hitrun_v4/data/prices/CPALL.BK.csv"
+ },
+ "CPF.BK": {
+  "file": "CPF_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "abcf0592d77083b05ee41d26de48f00c305de0aed251aee180e18575cc450bc2",
+  "copied_from": "/workspace/hitrun_v4/data/prices/CPF.BK.csv"
+ },
+ "CPN.BK": {
+  "file": "CPN_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "25ef033a1847da1ee18d1625039bb82b51e67304b0d8b0171ec5d1b4577d1ca0",
+  "copied_from": "/workspace/hitrun_v4/data/prices/CPN.BK.csv"
+ },
+ "CRC.BK": {
+  "file": "CRC_BK.csv",
+  "rows": 1640,
+  "first": "2020-02-20",
+  "last": "2026-11-30",
+  "sha256": "94cc930d2d05491b6f2185589655c879d302dbb2be0f8caa2cf432d42f5949b8",
+  "copied_from": "/workspace/hitrun_v4/data/prices/CRC.BK.csv"
+ },
+ "DELTA.BK": {
+  "file": "DELTA_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "4c11bf29bcc62cb5738a789d040fa95328454c16516d439389af068b50c1ad34",
+  "copied_from": "/workspace/hitrun_v4/data/prices/DELTA.BK.csv"
+ },
+ "DOHOME.BK": {
+  "file": "DOHOME_BK.csv",
+  "rows": 1774,
+  "first": "2019-08-06",
+  "last": "2026-11-30",
+  "sha256": "a2c231988204d7c3d3471d15118c349c8d93f2e8e2c4b60806d66ca2efba24a1",
+  "copied_from": "/workspace/hitrun_v4/data/prices/DOHOME.BK.csv"
+ },
+ "EA.BK": {
+  "file": "EA_BK.csv",
+  "rows": 3363,
+  "first": "2013-01-30",
+  "last": "2026-11-30",
+  "sha256": "7f24537ee1c5b91aa2f58659afd83b23f4ac3ecc5b4e96162497c25ea1a3f5df",
+  "copied_from": "/workspace/hitrun_v4/data/prices/EA.BK.csv"
+ },
+ "EGCO.BK": {
+  "file": "EGCO_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "6460f7ee90e4baf2285695bbb071e43d24fe3ae628c04fc3efe4a435319c61dd",
+  "copied_from": "/workspace/hitrun_v4/data/prices/EGCO.BK.csv"
+ },
+ "GLOBAL.BK": {
+  "file": "GLOBAL_BK.csv",
+  "rows": 4209,
+  "first": "2009-08-19",
+  "last": "2026-11-30",
+  "sha256": "1f1261a4994849346e3b7b84b3485ccb976e089d1a49315a417267a79ea19211",
+  "copied_from": "/workspace/hitrun_v4/data/prices/GLOBAL.BK.csv"
+ },
+ "GPSC.BK": {
+  "file": "GPSC_BK.csv",
+  "rows": 2805,
+  "first": "2015-05-18",
+  "last": "2026-11-30",
+  "sha256": "b551b7836fe99fdf41cf385b4e3d2f9a4b9f4c5c2c011261756113eb0584855e",
+  "copied_from": "/workspace/hitrun_v4/data/prices/GPSC.BK.csv"
+ },
+ "GULF.BK": {
+  "file": "GULF_BK.csv",
+  "rows": 399,
+  "first": "2025-04-03",
+  "last": "2026-11-30",
+  "sha256": "f1b1ef5686c9a0940504ab3c081ada07364e77898bd70e969e695a39656c3885",
+  "copied_from": "/workspace/hitrun_v4/data/prices/GULF.BK.csv"
+ },
+ "HANA.BK": {
+  "file": "HANA_BK.csv",
+  "rows": 8468,
+  "first": "1993-02-01",
+  "last": "2026-11-30",
+  "sha256": "8d8f96dcd7c8733eb26a659456d3377d170677c9582f40a679924d2cc72ae88e",
+  "copied_from": "/workspace/hitrun_v4/data/prices/HANA.BK.csv"
+ },
+ "HMPRO.BK": {
+  "file": "HMPRO_BK.csv",
+  "rows": 6187,
+  "first": "2001-10-30",
+  "last": "2026-11-30",
+  "sha256": "8bd9040a484eca0af940d1eeac76608bd082d07897ce741636b6f090176115ab",
+  "copied_from": "/workspace/hitrun_v4/data/prices/HMPRO.BK.csv"
+ },
+ "IRPC.BK": {
+  "file": "IRPC_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "a63251e8341a0506e0304450f048e2876113894e68a981298c636299b11338b9",
+  "copied_from": "/workspace/hitrun_v4/data/prices/IRPC.BK.csv"
+ },
+ "ITC.BK": {
+  "file": "ITC_BK.csv",
+  "rows": 964,
+  "first": "2022-12-09",
+  "last": "2026-11-30",
+  "sha256": "a12a9e51779c09f4cff06c7f0c9964375ea5d849bac6fc2d32bbc8e8ad7c7edb",
+  "copied_from": "/workspace/hitrun_v4/data/prices/ITC.BK.csv"
+ },
+ "IVL.BK": {
+  "file": "IVL_BK.csv",
+  "rows": 4092,
+  "first": "2010-02-05",
+  "last": "2026-11-30",
+  "sha256": "3d72b0ce63da0031b7d5dbdf456a25e7384c3ed182326758de29adb0e40dadf3",
+  "copied_from": "/workspace/hitrun_v4/data/prices/IVL.BK.csv"
+ },
+ "KBANK.BK": {
+  "file": "KBANK_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "c03669bdca12706ea0254cf902c4cd5d639bc534ffea12f8422b9387d473cb24",
+  "copied_from": "/workspace/hitrun_v4/data/prices/KBANK.BK.csv"
+ },
+ "KCE.BK": {
+  "file": "KCE_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "906af3c50be4cf466848423a72ff1b6df31557c6cf074694aa83806639053927",
+  "copied_from": "/workspace/hitrun_v4/data/prices/KCE.BK.csv"
+ },
+ "KKP.BK": {
+  "file": "KKP_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "2969d6cb148151c039f19d380375db26a9a9d7be0efaf41da263626dde49361c",
+  "copied_from": "/workspace/hitrun_v4/data/prices/KKP.BK.csv"
+ },
+ "KTB.BK": {
+  "file": "KTB_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "40fb0d52ef9a331281ebd6d4a43392569677788654f6462038b4f8153333b873",
+  "copied_from": "/workspace/hitrun_v4/data/prices/KTB.BK.csv"
+ },
+ "KTC.BK": {
+  "file": "KTC_BK.csv",
+  "rows": 5928,
+  "first": "2002-10-28",
+  "last": "2026-11-30",
+  "sha256": "8bd99899d7abd3644ee493d2a59e8c03b023dc49c10e5e6ad51d87b77bdb229d",
+  "copied_from": "/workspace/hitrun_v4/data/prices/KTC.BK.csv"
+ },
+ "LH.BK": {
+  "file": "LH_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "0142b00e94a1efca846acfb47fe9841dbdefc2ac5b51eed69259236d05edc2e4",
+  "copied_from": "/workspace/hitrun_v4/data/prices/LH.BK.csv"
+ },
+ "MINT.BK": {
+  "file": "MINT_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "ac1a56141a9158aec5b8d32a0be22c2cb409ba46f4eff7694a62d6a985a8d579",
+  "copied_from": "/workspace/hitrun_v4/data/prices/MINT.BK.csv"
+ },
+ "MTC.BK": {
+  "file": "MTC_BK.csv",
+  "rows": 2916,
+  "first": "2014-11-26",
+  "last": "2026-11-30",
+  "sha256": "f43d6b295ee19e0c9222490c52857e48b51276fd95013089888ebcb1cc93165c",
+  "copied_from": "/workspace/hitrun_v4/data/prices/MTC.BK.csv"
+ },
+ "OR.BK": {
+  "file": "OR_BK.csv",
+  "rows": 1403,
+  "first": "2021-02-11",
+  "last": "2026-11-30",
+  "sha256": "eca5b0c9819990c394e3434c171c6c0646fd208c85d21278a75ad845ece6dac6",
+  "copied_from": "/workspace/hitrun_v4/data/prices/OR.BK.csv"
+ },
+ "OSP.BK": {
+  "file": "OSP_BK.csv",
+  "rows": 1968,
+  "first": "2018-10-17",
+  "last": "2026-11-30",
+  "sha256": "31707380a7c1bcfe87586ac3fb82467637fa30f83ec759f6e4eb8784162a1b58",
+  "copied_from": "/workspace/hitrun_v4/data/prices/OSP.BK.csv"
+ },
+ "PTG.BK": {
+  "file": "PTG_BK.csv",
+  "rows": 3284,
+  "first": "2013-05-30",
+  "last": "2026-11-30",
+  "sha256": "267808a896a58215ae8bf0b9071b5937576c7118f91ded498938b9100deddd6e",
+  "copied_from": "/workspace/hitrun_v4/data/prices/PTG.BK.csv"
+ },
+ "PTT.BK": {
+  "file": "PTT_BK.csv",
+  "rows": 6160,
+  "first": "2001-12-06",
+  "last": "2026-11-30",
+  "sha256": "f763fc6997cdaa931c6226e6593a5c5da2863f7b8de8f169504d594219bd9e79",
+  "copied_from": "/workspace/hitrun_v4/data/prices/PTT.BK.csv"
+ },
+ "PTTEP.BK": {
+  "file": "PTTEP_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "bfe4290aecbeb5fc1e18cdd364a131f15f168916fe1ac711a0f29a5964762fe7",
+  "copied_from": "/workspace/hitrun_v4/data/prices/PTTEP.BK.csv"
+ },
+ "PTTGC.BK": {
+  "file": "PTTGC_BK.csv",
+  "rows": 3676,
+  "first": "2011-10-21",
+  "last": "2026-11-30",
+  "sha256": "b58e6eb0133c5852a489016065e855447101aea022f0443999a56a4a5f964d13",
+  "copied_from": "/workspace/hitrun_v4/data/prices/PTTGC.BK.csv"
+ },
+ "RATCH.BK": {
+  "file": "RATCH_BK.csv",
+  "rows": 6444,
+  "first": "2000-11-03",
+  "last": "2026-11-30",
+  "sha256": "ae14ddbd71f8a69b6d1d87764d975702ecbf869e4d61de4d3477cd524e21cf95",
+  "copied_from": "/workspace/hitrun_v4/data/prices/RATCH.BK.csv"
+ },
+ "SAWAD.BK": {
+  "file": "SAWAD_BK.csv",
+  "rows": 3054,
+  "first": "2014-05-08",
+  "last": "2026-11-30",
+  "sha256": "1f1a2712295dd576c3b12292ebb4cbbdc8df625433324b0d3f14e13b29c6d5a3",
+  "copied_from": "/workspace/hitrun_v4/data/prices/SAWAD.BK.csv"
+ },
+ "SCB.BK": {
+  "file": "SCB_BK.csv",
+  "rows": 1115,
+  "first": "2022-04-20",
+  "last": "2026-11-30",
+  "sha256": "c0d93c94bb7e3d921727b841481bfdc06e62cd41537929e62d351c0e4715ea40",
+  "copied_from": "/workspace/hitrun_v4/data/prices/SCB.BK.csv"
+ },
+ "SCC.BK": {
+  "file": "SCC_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "2574595035f7e390a621234aed140033700de4ce95c4d5d1e9e28cbac7703697",
+  "copied_from": "/workspace/hitrun_v4/data/prices/SCC.BK.csv"
+ },
+ "SCGP.BK": {
+  "file": "SCGP_BK.csv",
+  "rows": 1477,
+  "first": "2020-10-22",
+  "last": "2026-11-30",
+  "sha256": "d970334dd093e67e0519033c83f2491348d6066039b6785e86bf74d3822d9dec",
+  "copied_from": "/workspace/hitrun_v4/data/prices/SCGP.BK.csv"
+ },
+ "SPALI.BK": {
+  "file": "SPALI_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "3edaa29ef9c0c8e6a61bd09769aa413ea9faaadb0bda81d8eeab6d8b0a86aea2",
+  "copied_from": "/workspace/hitrun_v4/data/prices/SPALI.BK.csv"
+ },
+ "SPRC.BK": {
+  "file": "SPRC_BK.csv",
+  "rows": 2665,
+  "first": "2015-12-08",
+  "last": "2026-11-30",
+  "sha256": "c113108e745ef32ce08c97c58827be5160a9c4a3bd46c25468e52510cc8730f5",
+  "copied_from": "/workspace/hitrun_v4/data/prices/SPRC.BK.csv"
+ },
+ "STA.BK": {
+  "file": "STA_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "52e81059ca8733e7cfbbd2e504830fd1df0888508258ea5a6beb362e92aa6219",
+  "copied_from": "/workspace/hitrun_v4/data/prices/STA.BK.csv"
+ },
+ "TASCO.BK": {
+  "file": "TASCO_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "66afe606518b30914f20182c6729110ad2898a5cbffb552098ad3e8bf13f8e87",
+  "copied_from": "/workspace/hitrun_v4/data/prices/TASCO.BK.csv"
+ },
+ "THG.BK": {
+  "file": "THG_BK.csv",
+  "rows": 2179,
+  "first": "2017-12-07",
+  "last": "2026-11-30",
+  "sha256": "a2056649f3d3d4e27f406bcbf337ef69825519f667aaea556ca7a24b96621010",
+  "copied_from": "/workspace/hitrun_v4/data/prices/THG.BK.csv"
+ },
+ "TIDLOR.BK": {
+  "file": "TIDLOR_BK.csv",
+  "rows": 374,
+  "first": "2025-05-16",
+  "last": "2026-11-30",
+  "sha256": "9287cd5d43a6a0503fef7c7db0005db39bbf902cd65b15ab4ed21c9949c5eb32",
+  "copied_from": "/workspace/hitrun_v4/data/prices/TIDLOR.BK.csv"
+ },
+ "TISCO.BK": {
+  "file": "TISCO_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "ec4418e81d3d847dcb8bf850a8dfd28d07b1088df2261d295388b21f2347bfb5",
+  "copied_from": "/workspace/hitrun_v4/data/prices/TISCO.BK.csv"
+ },
+ "TOP.BK": {
+  "file": "TOP_BK.csv",
+  "rows": 5407,
+  "first": "2004-10-26",
+  "last": "2026-11-30",
+  "sha256": "3d9bd5aef07cdcc9c474db99542f255d46cf914258981968542ba9779dea9751",
+  "copied_from": "/workspace/hitrun_v4/data/prices/TOP.BK.csv"
+ },
+ "TRUE.BK": {
+  "file": "TRUE_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "8fcf6f71e106c97024a840a0cd52a955513954b409dffb7dc653dd3b22877e00",
+  "copied_from": "/workspace/hitrun_v4/data/prices/TRUE.BK.csv"
+ },
+ "TTB.BK": {
+  "file": "TTB_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "a55c76d3d331f6334faa51318695c86293410e381a5d49382392f77967a4dd2c",
+  "copied_from": "/workspace/hitrun_v4/data/prices/TTB.BK.csv"
+ },
+ "TU.BK": {
+  "file": "TU_BK.csv",
+  "rows": 6662,
+  "first": "2000-01-04",
+  "last": "2026-11-30",
+  "sha256": "880e1cacdfd8c011b98207cfb47f31c17025eed136500f974bf5880e6de7b28b",
+  "copied_from": "/workspace/hitrun_v4/data/prices/TU.BK.csv"
+ },
+ "WHA.BK": {
+  "file": "WHA_BK.csv",
+  "rows": 3418,
+  "first": "2012-11-08",
+  "last": "2026-11-30",
+  "sha256": "343f74f0c86c40d097a83b69b57c3f617fb01630677b851eb5d5dbd1cc439d5c",
+  "copied_from": "/workspace/hitrun_v4/data/prices/WHA.BK.csv"
+ },
+ "^SET.BK": {
+  "file": "_SET_BK.csv",
+  "rows": 1,
+  "first": "2026-11-30",
+  "last": "2026-11-30",
+  "sha256": "38a9a84792041aab7abb80269f2d7e1cfb88955729fb77b2d10b2fdfed5f7443",
+  "copied_from": "/workspace/hitrun_v4/data/prices/^SET.BK.csv"
+ },
+ "SET_SEED": {
+  "file": "SET_SEED.csv",
+  "rows": 4360,
+  "first": "2008-12-30",
+  "last": "2026-11-27",
+  "sha256": "68063f0da0ac7b2af8f9f832341b18ab71990cf6792f94eec59b8a1bbfd4954b",
+  "copied_from": "/workspace/hitrun_v4/data/IDX_SET.BK_seed.csv"
+ },
+ "THB=X": {
+  "file": "THB_X.csv",
+  "rows": 5966,
+  "first": "2003-12-01",
+  "last": "2026-11-30",
+  "sha256": "0cf1200d3da9e5c4ac8f46edef4deccfae81b1546e27520a20f7644027974281",
+  "copied_from": "/workspace/hitrun_v4/data/prices/THB=X.csv"
+ },
+ "QQQ": {
+  "file": "QQQ.csv",
+  "rows": 6974,
+  "first": "1999-03-10",
+  "last": "2026-11-27",
+  "sha256": "a1154fb65d48d710752cae1479b63ede01334edd74b5c6e246f187b1a4afaf91",
+  "copied_from": "/workspace/portfolio-300k-design/data/QQQ.csv"
+ },
+ "QQQM": {
+  "file": "QQQM.csv",
+  "rows": 1539,
+  "first": "2020-10-13",
+  "last": "2026-11-27",
+  "sha256": "b70998bcc69413f569a1ede735f6e164469959c494ee5db364f615f7210e2224",
+  "copied_from": "/workspace/portfolio-300k-design/data/QQQM.csv"
+ },
+ "GLD": {
+  "file": "GLD.csv",
+  "rows": 5541,
+  "first": "2004-11-18",
+  "last": "2026-11-27",
+  "sha256": "c878be8cc3d1e9a08933b30c34651b5e50ebf2b6d5d15338c126252d175d2873",
+  "copied_from": "/workspace/portfolio-300k-design/data/GLD.csv"
+ },
+ "SGOV": {
+  "file": "SGOV.csv",
+  "rows": 1633,
+  "first": "2020-06-01",
+  "last": "2026-11-27",
+  "sha256": "4c2e4671d0aa3ebfeb099f5845807d6bcd3f262f8199b546300e59a2a43a4ca7",
+  "copied_from": "/workspace/portfolio-300k-design/data/SGOV.csv"
+ },
+ "^IRX": {
+  "file": "_IRX.csv",
+  "rows": 14247,
+  "first": "1970-01-02",
+  "last": "2026-11-27",
+  "sha256": "42b230581691cfd1040c922c17cbc2e767177f3b0f8f3ad476977c64576be727",
+  "copied_from": "/workspace/portfolio-300k-design/data/IRX.csv"
+ },
+ "THGOLD": {
+  "file": "THGOLD.csv",
+  "rows": 6303,
+  "first": "2006-05-01",
+  "last": "2026-11-30",
+  "sha256": "9f92d42870cbf58eca25557a82cc8895ebda78ff4b75f349d362d398d4aa01ff",
+  "copied_from": "/workspace/portfolio-300k-design/data/THGOLD_D1.csv"
+ }
+}
