@@ -1,0 +1,65 @@
+# HitRun P3 — configuration (all rules pre-specified; do NOT tune on the backtest)
+mode: P3                    # P3 = US sleeve dual-momentum QQQ/GLD (GLD signals, GLDM traded) -> SGOV ;  P2 = US sleeve QQQ -> SGOV
+                            # (override with env var HITRUN_MODE=P2)
+capital_thb: 300000         # total capital used by backtest (and default for live_signal.py)
+split: {thai: 0.5, us: 0.5} # initial split. Sleeves are independent EXCEPT the 6-monthly 50/50 rebalance (variants.A_enabled, below)
+
+signals:
+  sma_days: 200
+  mom_days: 252             # trading observations (~12 months)
+  top_n: 5
+  min_mom: 0.0              # Thai stock must have 12m momentum > 0 to be eligible
+
+thai:
+  universe_file: data/universe_thai.txt   # same 64 names as V3
+  market_symbol: ^SET.BK
+  gold_symbol: THGOLD                     # Thai Gold Traders Association gold-bar SELL price (THB per baht-weight)
+  lot: 100
+  cost_side: 0.00168        # 0.168 %/side all-in (commission + VAT + exchange fees), backtest assumption
+  gold_fee_thb: 5.0         # per gold purchase
+  gold_sell_spread_thb: 200 # per baht-weight, applied on SELL only (price series is the sell-out/ask price)
+
+us:
+  risk_symbol_backtest: QQQ # signal + backtest series (reference numbers)
+  risk_symbol_live: QQQ     # what the system tells you to BUY on Webull (Task-4: was QQQM; QQQM is POD's separate personal DCA pot)
+  ignore_symbols: [QQQM]    # never in an order: if it appears in holdings.json it is ignored (personal DCA pot, not the system's)
+  gold_symbol: GLD          # SIGNAL series (dual momentum + SMA200): longer history than GLDM
+  gold_trade_symbol: GLDM   # what is actually BOUGHT/SOLD for the gold position (same gold, lower fee 0.10 % vs 0.40 %)
+  park_symbol: SGOV
+  tbill_symbol: ^IRX        # synthetic T-bill TR used before SGOV listing
+  sgov_listed: "2020-06-01"
+  cost_side: 0.0005         # 5 bp/side (Webull $0 commission + spread). 2x = 10 bp = Webull TH 0.10%/side
+  fx_symbol: THB=X
+
+backtest:
+  start: "2012-01-04"
+  oos_start: "2021-01-04"   # IS = before this date, OOS = from this date (re-based to 300k)
+  end: "2026-11-30"
+  snapshot_dir: data/snapshot_2026-11-30   # frozen reference data (read-only, hash-checked by tests)
+  exec_delay_trading_days: 1   # 1 = next common Thai/US session; 0 = same-close legacy research only
+  fx_spike_threshold: 0.025
+
+fixes:                       # bug-fixes from the external review (Dec-2026). all false = exact SS-21 legacy engine
+  us_park_notrade: true        # 3a: keep SGOV when the US target stays SGOV (no monthly sell/re-buy churn)
+  gold_mark_bid: true          # 3b: mark THGOLD NAV at the bid (sell price - 200 THB spread), not the ask
+  backtest_max_stale_days: true  # 3d: backtest uses the same stale-price filter as live (live.max_stale_days)
+
+variants:
+  A_enabled: true              # Task-4: variant A is the OFFICIAL DEFAULT (backtest headline, live_signal, dashboard)
+                               #   A = bring the Thai and US sleeves back to 50/50 on the Jun + Dec official month-end
+  B_enabled: false             # variant B = A + graded Thai exposure: PAPER-TRADE ONLY, never in the order sheet
+  name: B                      # name of the paper-trade variant shown on the dashboard
+  rebalance_months: 6          # A/B: rebalance every N months (month % N == 0 -> Jun/Dec for 6), SET holiday calendar
+  transfer_cost: 0.004         # A/B: FX + transfer cost on the moved amount (0.4 %)
+  graded_smas: [100, 150, 200] # B: Thai stock exposure = (# of these SET SMAs the SET is above) / 3 ; rest cash
+                               # B: THGOLD (if > SMA200) only when SET is below ALL of them
+
+live:
+  cache_dir: data/cache      # refreshed by `python data.py refresh`; seeded from the snapshot
+  max_stale_days: 5          # live-only guard: ignore a Thai stock whose last bar is older than this (None in backtest)
+  us_asof: prior_us_close     # scheduled US close strictly before the SET signal date; overrides are research only
+  commission_us_pct: 0.0010  # Webull TH 0.10%/side used for cost estimates in order sheet
+  commission_th_pct: 0.00168
+  us_plan_buffer_hours: 1    # order plan stays valid this many hours after the US regular session close of the execution day
+  gold_max_stale_days: 3     # THGOLD must have a bar within this many days of the REAL Bangkok date (GTA publishes ~daily; weekend/holiday gaps up to 2 d)
+  gold_sell_step_baht: 0.01  # THGOLD trade increment (baht-weight): sells round UP to it (capped at holding), buys round DOWN

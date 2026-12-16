@@ -1,0 +1,16 @@
+{
+  "thai": {
+    "cash_thb": 150000,
+    "positions": {},
+    "gold_baht": 0.0
+  },
+  "us": {
+    "cash_usd": 4402.7,
+    "positions": {
+      "QQQ": 0,
+      "GLDM": 0,
+      "SGOV": 0
+    }
+  },
+  "simulated": true
+}

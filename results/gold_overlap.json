@@ -1,0 +1,81 @@
+{
+ "P3": {
+  "n_months": 178,
+  "both_gold_months": 19,
+  "both_gold_pct": 0.10674157303370786,
+  "thai_gold_only_months": 41,
+  "us_gld_only_months": 26,
+  "any_gold_months": 86,
+  "overlap_days": 412,
+  "total_days": 3871,
+  "episodes": [
+   {
+    "first_signal": "2016-03-01",
+    "last_signal": "2016-03-01",
+    "months": 1
+   },
+   {
+    "first_signal": "2019-10-01",
+    "last_signal": "2019-10-01",
+    "months": 1
+   },
+   {
+    "first_signal": "2020-03-02",
+    "last_signal": "2020-06-01",
+    "months": 4
+   },
+   {
+    "first_signal": "2020-08-03",
+    "last_signal": "2020-08-03",
+    "months": 1
+   },
+   {
+    "first_signal": "2023-04-03",
+    "last_signal": "2023-05-02",
+    "months": 2
+   },
+   {
+    "first_signal": "2024-08-01",
+    "last_signal": "2024-09-03",
+    "months": 2
+   },
+   {
+    "first_signal": "2025-02-03",
+    "last_signal": "2025-09-02",
+    "months": 8
+   }
+  ],
+  "us_months": {
+   "RISK": 117,
+   "GLD": 45,
+   "SGOV": 9,
+   "TBILL": 7
+  },
+  "thai_months": {
+   "STOCKS": 101,
+   "GOLD": 60,
+   "CASH": 17
+  }
+ },
+ "P2": {
+  "n_months": 178,
+  "both_gold_months": 0,
+  "both_gold_pct": 0.0,
+  "thai_gold_only_months": 60,
+  "us_gld_only_months": 0,
+  "any_gold_months": 60,
+  "overlap_days": 0,
+  "total_days": 3871,
+  "episodes": [],
+  "us_months": {
+   "RISK": 150,
+   "SGOV": 16,
+   "TBILL": 12
+  },
+  "thai_months": {
+   "STOCKS": 101,
+   "GOLD": 60,
+   "CASH": 17
+  }
+ }
+}
