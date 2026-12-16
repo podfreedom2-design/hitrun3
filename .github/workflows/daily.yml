@@ -97,7 +97,8 @@ jobs:
 
   deploy:
     needs: signal
-    if: needs.signal.result == 'success'
+    # github-pages only allows main. Skip on other branches so a dispatch there is not a failed deploy.
+    if: needs.signal.result == 'success' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment:
